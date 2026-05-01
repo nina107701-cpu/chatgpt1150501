@@ -1,0 +1,2 @@
+Place the user-provided cover image here and rename it to:
+public/cover-magic-cat.png
